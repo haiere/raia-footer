@@ -3,11 +3,11 @@
 <img src="https://i.postimg.cc/GmWt2wch/H-blue.webp" alt="Haiere logo" width="120" />
 
 # Legal, Tools & Sitemap
-### Raia Footer v4.0.2: Official Legal Hub for Haiere
+### Raia Footer v4.0.3: Official Legal Hub for Haiere
 
 <p>
   <a href="https://hajir.is-a.dev/raia-footer/">
-    <img src="https://img.shields.io/badge/Live_Demo-hajir.is--a.dev/raia--footer-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Live demo">
+    <img src="https://img.shields.io/badge/Live_Demo-hajir.is--a.dev/raia--footer-00C7B7?style=for-the-badge&logo=internetexplorer&logoColor=white" alt="Live demo">
   </a>
   <a href="https://github.com/haiere">
     <img src="https://img.shields.io/badge/GitHub-haiere-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
@@ -15,8 +15,8 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/version-4.0.2-6366f1?style=for-the-badge" alt="Version 4.0.2">
-  <img src="https://img.shields.io/badge/updated-November_13,_2026-8b5cf6?style=for-the-badge" alt="Updated November 13, 2026">
+  <img src="https://img.shields.io/badge/version-4.0.3-6366f1?style=for-the-badge" alt="Version 4.0.3">
+  <img src="https://img.shields.io/badge/updated-November_13,_2026-8b5cf6?style=for-the-badge" alt="Updated November 28, 2026">
   <img src="https://img.shields.io/badge/license-CC0_1.0-EF9421?style=for-the-badge&logo=creativecommons&logoColor=white" alt="License CC0 1.0">
 </p>
 
@@ -43,7 +43,7 @@ Static interface with Indonesian and English support.
 
 ## About
 
-**Legal, Tools & Sitemap** is the central hub for the Haiere ecosystem. It puts the legal documents and a directory of Haiere pages, tools, AI assistants, and games into one static site. Each section has its own address, so you can link straight to the part you need, such as `/#privacy`.
+**Legal, Tools & Sitemap** is the central hub for the Haiere ecosystem. It puts the legal documents and a directory of Haiere pages, tools, AI assistants, and games into one static site. Each section has its own address, such as `/privacy/`.
 
 The site is written in plain HTML, CSS, and JavaScript. It has no framework and no build step.
 
@@ -170,12 +170,12 @@ Nothing is sent to a server. The values stay in the visitor's browser.
 
 | Name | Description | Link |
 |---|---|---|
-| HajirSync | Sync lyrics with your song. | https://hajirsync.haiere.workers.dev/ |
-| Raia Vault | A personal password vault. | https://raia-vault.haiere.workers.dev/ |
-| Raia Scrub | Clean the metadata from your files. | https://raia-scrub.haiere.workers.dev/ |
-| Raia Delta | Compare two texts and spot the differences. | https://raia-delta.haiere.workers.dev/ |
-| Raia Minify | Shrink the size of HTML, CSS, and JS files. | https://raiaminify.haiere.workers.dev/ |
-| RaiaSpace | A digital workspace from Raia. | https://raiaspace.haiere.workers.dev |
+| HajirSync | Sync lyrics with your song. | https://hajir.is-a.dev/hajirsync/ |
+| Raia Vault | A personal password vault. | https://hajir.is-a.dev/raia-vault/ |
+| Raia Scrub | Clean the metadata from your files. | https://hajir.is-a.dev/raia-scrub/ |
+| Raia Delta | Compare two texts and spot the differences. | https://hajir.is-a.dev/raia-delta/ |
+| Raia Minify | Shrink the size of HTML, CSS, and JS files. | https://hajir.is-a.dev/raiaminify/ |
+| RaiaSpace | A digital workspace from Raia. | https://hajir.is-a.dev/raiaspace |
 | Calc | A simple calculator for everyday needs. | https://hajir.is-a.dev/calc |
 | QRe | Make QR codes in your browser. Everything is processed locally. | https://hajir.is-a.dev/qre |
 
@@ -199,12 +199,12 @@ Nothing is sent to a server. The values stay in the visitor's browser.
 
 | Project | Description | Link |
 |---|---|---|
-| HajirSync | LRC lyrics generator. | https://hajirsync.haiere.workers.dev/ |
-| Raia Delta | Text difference checker. | https://raia-delta.haiere.workers.dev/ |
-| Raia Scrub | Metadata cleaner. | https://raia-scrub.haiere.workers.dev/ |
-| Raia Vault | Password manager. | https://raia-vault.haiere.workers.dev/ |
-| Signature Music | Web music player. | https://signature-music.netlify.app |
-| RaiaMinify | File minifier. | https://raiaminify.haiere.workers.dev/ |
+| HajirSync | LRC lyrics generator. | https://hajir.is-a.dev/hajirsync/ |
+| Raia Delta | Text difference checker. | https://hajir.is-a.dev/raia-delta/ |
+| Raia Scrub | Metadata cleaner. | https://hajir.is-a.dev/raia-scrub/ |
+| Raia Vault | Password manager. | https://hajir.is-a.dev/raia-vault/ |
+| Signature Music | Web music player. | https://signature-music.vercel.app |
+| RaiaMinify | File minifier. | https://hajir.is-a.dev/raiaminify/ |
 | QRe | QR code generator. | https://hajir.is-a.dev/qre |
 | RAIA AI | AI chatbot with 9+ providers. | https://hajir.is-a.dev/raia-ai/ |
 
@@ -244,7 +244,16 @@ Nothing is sent to a server. The values stay in the visitor's browser.
 
 ## Changelog
 
-### v4.0.2: November 13, 2026
+### v4.0.3: November 28, 2026
+
+- Clean path routes for each section (`/privacy/`, `/terms/`, `/tools/`, `/ai-bots/`, `/games/`, and so on). Old `#hash` links redirect automatically.
+- Tool, AI, and game lists are data modules in `data/`. The page is also rendered without JavaScript.
+- Scroll reveal uses IntersectionObserver with `opacity` and `transform` only. GSAP is no longer loaded.
+- Added links to Styleguide and Games in the footer.
+- Icons for tools, AI, and games are redrawn from the new SVG set. Other icons are unchanged.
+- Run `python3 build.py` after editing the data or the template.
+
+### v4.0.3: November 28, 2026
 
 - Sections open from hash links such as `/#privacy` and `/#tools`.
 - Icons are drawn as one inline SVG sprite.
@@ -274,6 +283,6 @@ Nothing is sent to a server. The values stay in the visitor's browser.
 
 <div align="center">
 
-Last updated: November 13, 2026 · Made by Haiere
+Last updated: November 28, 2026 · Made by Haiere
 
 </div>

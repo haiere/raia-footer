@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Raia Footer v4.0.2 · i18n.js
+   Raia Footer v4.0.3 · i18n.js
    Bilingual dictionary: id (Bahasa Indonesia) and en (English)
    Applies translations to [data-i18n] (innerHTML, keeps HTML tags)
    and [data-i18n-aria] (aria-label). Saves choice in localStorage.
@@ -14,8 +14,8 @@
 
     var DICT = {
         en: {
-            'meta.title': 'Legal Info, Tools & Page List | Raia Footer v4.0.2',
-            'meta.description': 'Important information about Raia Footer v4.0.2: privacy, terms of use, sitemap, cookies, tools, AI and bots, and games.',
+            'meta.title': 'Legal Info, Tools & Page List | Raia Footer v4.0.3',
+            'meta.description': 'Important information about Raia Footer v4.0.3: privacy, terms of use, sitemap, cookies, tools, AI and bots, and games.',
 
             'skip': 'Skip to main content',
             'brand': 'Haiere',
@@ -29,12 +29,12 @@
             'aria.menu': 'Open menu',
             'aria.top': 'Back to top',
 
-            'hero.eyebrow': 'Raia Footer v4.0.2 · November 13, 2026',
+            'hero.eyebrow': 'Raia Footer v4.0.3 · November 28, 2026',
             'hero.title': 'Legal Info, Tools & Page List',
             'hero.subtitle': 'The important things about this site, written in plain words.',
 
             'about.title': 'About Raia Footer',
-            'about.text': 'Raia Footer is a site footer you can drop into your own website. Version 4.0.2 refreshes the look, improves the text, and makes the pages easier to use on any screen.',
+            'about.text': 'Raia Footer is a site footer you can drop into your own website. Version 4.0.3 refreshes the look, improves the text, and makes the pages easier to use on any screen.',
 
             'tab.privacy': 'Privacy',
             'tab.terms': 'Terms of Use',
@@ -45,7 +45,7 @@
             'tab.games': 'Games',
 
             'privacy.title': 'Privacy Rules',
-            'privacy.version': 'Version 4.0.2 · November 13, 2026',
+            'privacy.version': 'Version 4.0.3 · November 28, 2026',
             'privacy.intro': 'In short: we only collect what we need, and only what you give us yourself. We <strong>never sell</strong> your data.',
             'privacy.data.title': '1. What data do we collect?',
             'privacy.data.item1': '<strong>What you type yourself</strong>, such as your name and message in the contact form.',
@@ -76,7 +76,7 @@
             'copy.privacy': 'Copy privacy summary',
 
             'terms.title': 'Terms of Use',
-            'terms.version': 'Version 4.0.2 · November 13, 2026',
+            'terms.version': 'Version 4.0.3 · November 28, 2026',
             'terms.intro': 'By using this site, you agree to the rules below. They are fair and simple.',
             'terms.ip.title': '1. Everything here belongs to Haiere',
             'terms.ip.desc1': 'This includes:',
@@ -109,7 +109,7 @@
             'terms.summary': '<strong>In short:</strong> Everything belongs to Haiere. Free for personal use. For commercial use, ask first. This site is provided "as is".',
 
             'sitemap.title': 'Sitemap',
-            'sitemap.version': 'All pages · Version 4.0.2',
+            'sitemap.version': 'All pages · Version 4.0.3',
             'sitemap.main.title': 'Main pages',
             'sitemap.home': 'Home',
             'sitemap.home.desc': 'Profile, bio, and music player',
@@ -136,7 +136,7 @@
             'sitemap.social.title': 'Social media and contact',
             'sitemap.social.note': 'For official contact, use the form on the main page or email isthajir@proton.me.',
             'copy.changelog': 'Copy version history',
-            'changelog.title': 'Version history: v4.0.2',
+            'changelog.title': 'Version history: v4.0.3',
             'changelog.item0': '<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Pages now open from short links such as <code>/#privacy</code> and <code>/#tools</code>.',
             'changelog.item1': '<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Refreshed look: Aurora Navy theme with cyan and gold accents.',
             'changelog.item2': '<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Fonts: Sora (headings), Inter (body), and JetBrains Mono (data).',
@@ -145,7 +145,7 @@
             'changelog.item5': '<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Accessibility: keyboard focus, labels, and reduced motion.',
 
             'cookies.title': 'Cookie Rules',
-            'cookies.version': 'Version 4.0.2 · November 13, 2026',
+            'cookies.version': 'Version 4.0.3 · November 28, 2026',
             'cookies.intro': 'We use cookies to make this site more comfortable for you. Here is the simple version.',
             'cookies.what.title': '1. What is a cookie?',
             'cookies.what.desc': 'A cookie is a small file saved on your device when you open a site. It works like a short note. It helps the site remember your choices, such as theme or language, when you come back.',
@@ -181,7 +181,7 @@
             'cookies.summary': '<strong>In short:</strong> Cookies are only used for your comfort, to remember your theme, your language, and anonymous stats. You can manage them yourself at any time.',
 
             'tools.title': 'Hajir Tools',
-            'tools.version': 'Version 4.0.2 · November 13, 2026',
+            'tools.version': 'Version 4.0.3 · November 28, 2026',
             'tools.intro': 'A set of digital tools from the Haiere ecosystem. All of them are light and run right in your browser.',
             'tools.cta': 'Open tool',
             'tools.hajirsync.name': 'HajirSync',
@@ -202,7 +202,7 @@
             'tools.qre.desc': 'Make QR codes in your browser. Everything is processed locally.',
 
             'ai.title': 'AI and Bots',
-            'ai.version': 'Version 4.0.2 · November 13, 2026',
+            'ai.version': 'Version 4.0.3 · November 28, 2026',
             'ai.intro': 'Digital assistants from the Haiere ecosystem. Pick one to start chatting.',
             'ai.badge': 'AI',
             'ai.cta': 'Start chat',
@@ -212,7 +212,7 @@
             'ai.kirana.desc': 'An AI assistant from Haiere.',
 
             'games.title': 'Games',
-            'games.version': 'Version 4.0.2 · November 13, 2026',
+            'games.version': 'Version 4.0.3 · November 28, 2026',
             'games.intro': 'Light games you can play right in the browser.',
             'games.cta': 'Play',
             'games.chess.name': 'Chess',
@@ -239,8 +239,8 @@
         },
 
         id: {
-            'meta.title': 'Info Hukum, Tools & Daftar Halaman | Raia Footer v4.0.2',
-            'meta.description': 'Informasi penting tentang Raia Footer v4.0.2: privasi, syarat penggunaan, peta situs, cookie, tools, AI dan bot, serta game.',
+            'meta.title': 'Info Hukum, Tools & Daftar Halaman | Raia Footer v4.0.3',
+            'meta.description': 'Informasi penting tentang Raia Footer v4.0.3: privasi, syarat penggunaan, peta situs, cookie, tools, AI dan bot, serta game.',
 
             'skip': 'Lewati ke konten utama',
             'brand': 'Haiere',
@@ -254,12 +254,12 @@
             'aria.menu': 'Buka menu',
             'aria.top': 'Kembali ke atas',
 
-            'hero.eyebrow': 'Raia Footer v4.0.2 · 13 November 2026',
+            'hero.eyebrow': 'Raia Footer v4.0.3 · 28 November 2026',
             'hero.title': 'Info Hukum, Tools & Daftar Halaman',
             'hero.subtitle': 'Hal-hal penting tentang situs ini, ditulis dengan bahasa sederhana.',
 
             'about.title': 'Tentang Raia Footer',
-            'about.text': 'Raia Footer adalah footer situs yang bisa kamu pasang di website sendiri. Versi 4.0.2 menyegarkan tampilannya, merapikan teks, dan membuat halaman lebih nyaman dibuka di layar mana pun.',
+            'about.text': 'Raia Footer adalah footer situs yang bisa kamu pasang di website sendiri. Versi 4.0.3 menyegarkan tampilannya, merapikan teks, dan membuat halaman lebih nyaman dibuka di layar mana pun.',
 
             'tab.privacy': 'Privasi',
             'tab.terms': 'Syarat Penggunaan',
@@ -270,7 +270,7 @@
             'tab.games': 'Game',
 
             'privacy.title': 'Aturan Privasi',
-            'privacy.version': 'Versi 4.0.2 · 13 November 2026',
+            'privacy.version': 'Versi 4.0.3 · 28 November 2026',
             'privacy.intro': 'Singkatnya: kami hanya mengambil data yang benar-benar perlu, dan hanya yang kamu berikan sendiri. Data kamu <strong>tidak pernah dijual</strong>.',
             'privacy.data.title': '1. Data apa yang kami ambil?',
             'privacy.data.item1': '<strong>Yang kamu ketik sendiri</strong>, seperti nama dan pesan di formulir kontak.',
@@ -301,7 +301,7 @@
             'copy.privacy': 'Salin ringkasan privasi',
 
             'terms.title': 'Syarat Penggunaan',
-            'terms.version': 'Versi 4.0.2 · 13 November 2026',
+            'terms.version': 'Versi 4.0.3 · 28 November 2026',
             'terms.intro': 'Dengan memakai situs ini, kamu setuju dengan aturan di bawah. Aturannya adil dan sederhana.',
             'terms.ip.title': '1. Semua yang ada di sini milik Haiere',
             'terms.ip.desc1': 'Ini mencakup:',
@@ -334,7 +334,7 @@
             'terms.summary': '<strong>Singkatnya:</strong> Semuanya milik Haiere. Gratis untuk pemakaian pribadi. Untuk pemakaian komersial, tanyakan dulu. Situs ini disediakan "apa adanya".',
 
             'sitemap.title': 'Peta Situs',
-            'sitemap.version': 'Semua halaman · Versi 4.0.2',
+            'sitemap.version': 'Semua halaman · Versi 4.0.3',
             'sitemap.main.title': 'Halaman utama',
             'sitemap.home': 'Beranda',
             'sitemap.home.desc': 'Profil, bio, dan pemutar musik',
@@ -361,7 +361,7 @@
             'sitemap.social.title': 'Media sosial dan kontak',
             'sitemap.social.note': 'Untuk kontak resmi, pakai formulir di halaman utama atau email isthajir@proton.me.',
             'copy.changelog': 'Salin riwayat versi',
-            'changelog.title': 'Riwayat versi: v4.0.2',
+            'changelog.title': 'Riwayat versi: v4.0.3',
             'changelog.item0': '<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Halaman sekarang bisa dibuka lewat tautan singkat seperti <code>/#privacy</code> dan <code>/#tools</code>.',
             'changelog.item1': '<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Tampilan baru dengan tema Aurora Navy, aksen cyan dan emas.',
             'changelog.item2': '<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Font: Sora (judul), Inter (isi), dan JetBrains Mono (data).',
@@ -370,7 +370,7 @@
             'changelog.item5': '<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Aksesibilitas: fokus keyboard, label, dan gerakan yang dikurangi.',
 
             'cookies.title': 'Aturan Cookie',
-            'cookies.version': 'Versi 4.0.2 · 13 November 2026',
+            'cookies.version': 'Versi 4.0.3 · 28 November 2026',
             'cookies.intro': 'Kami memakai cookie agar situs ini lebih nyaman untukmu. Ini penjelasan sederhananya.',
             'cookies.what.title': '1. Apa itu cookie?',
             'cookies.what.desc': 'Cookie adalah file kecil yang disimpan di perangkatmu saat kamu membuka sebuah situs. Cookie seperti catatan pendek. Cookie membantu situs mengingat pilihanmu, seperti tema atau bahasa, saat kamu kembali.',
@@ -406,7 +406,7 @@
             'cookies.summary': '<strong>Singkatnya:</strong> Cookie hanya dipakai untuk kenyamananmu, yaitu mengingat tema, bahasa, dan statistik anonim. Kamu bisa mengaturnya sendiri kapan saja.',
 
             'tools.title': 'Tools Hajir',
-            'tools.version': 'Versi 4.0.2 · 13 November 2026',
+            'tools.version': 'Versi 4.0.3 · 28 November 2026',
             'tools.intro': 'Kumpulan tools digital dari ekosistem Haiere. Semuanya ringan dan berjalan langsung di browser kamu.',
             'tools.cta': 'Buka tool',
             'tools.hajirsync.name': 'HajirSync',
@@ -427,7 +427,7 @@
             'tools.qre.desc': 'Buat kode QR langsung di browser. Semua diproses secara lokal.',
 
             'ai.title': 'AI dan Bot',
-            'ai.version': 'Versi 4.0.2 · 13 November 2026',
+            'ai.version': 'Versi 4.0.3 · 28 November 2026',
             'ai.intro': 'Asisten digital dari ekosistem Haiere. Pilih salah satu untuk mulai mengobrol.',
             'ai.badge': 'AI',
             'ai.cta': 'Mulai chat',
@@ -437,7 +437,7 @@
             'ai.kirana.desc': 'Asisten AI dari Haiere.',
 
             'games.title': 'Game',
-            'games.version': 'Versi 4.0.2 · 13 November 2026',
+            'games.version': 'Versi 4.0.3 · 28 November 2026',
             'games.intro': 'Game ringan yang bisa kamu mainkan langsung di browser.',
             'games.cta': 'Main',
             'games.chess.name': 'Catur',
