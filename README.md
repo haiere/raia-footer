@@ -7,7 +7,7 @@
 
 <p>
   <a href="https://hajir.is-a.dev/raia-footer/">
-    <img src="https://img.shields.io/badge/Live_Demo-hajir.is--a.dev/raia--footer-00C7B7?style=for-the-badge&logo=internetexplorer&logoColor=white" alt="Live demo">
+    <img src="https://img.shields.io/badge/Live_Demo-hajir.is--a.dev/raia--footer-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo">
   </a>
   <a href="https://github.com/haiere">
     <img src="https://img.shields.io/badge/GitHub-haiere-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
@@ -16,7 +16,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/version-4.0.3-6366f1?style=for-the-badge" alt="Version 4.0.3">
-  <img src="https://img.shields.io/badge/updated-November_13,_2026-8b5cf6?style=for-the-badge" alt="Updated November 28, 2026">
+  <img src="https://img.shields.io/badge/updated-November_28,_2026-8b5cf6?style=for-the-badge" alt="Updated November 28, 2026">
   <img src="https://img.shields.io/badge/license-CC0_1.0-EF9421?style=for-the-badge&logo=creativecommons&logoColor=white" alt="License CC0 1.0">
 </p>
 
@@ -24,7 +24,7 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 </p>
 
 <p>
@@ -34,8 +34,8 @@
 </p>
 
 <strong>Official legal, tools, AI, and games hub for Haiere.</strong><br>
-Privacy · Terms · Sitemap · Cookies · Tools · AI / Bot · Games<br>
-Static interface with Indonesian and English support.
+Privacy · Terms · Sitemap · Cookies · Tools · AI / Bots · Games<br>
+Static site with Indonesian and English support.
 
 </div>
 
@@ -43,16 +43,19 @@ Static interface with Indonesian and English support.
 
 ## About
 
-**Legal, Tools & Sitemap** is the central hub for the Haiere ecosystem. It puts the legal documents and a directory of Haiere pages, tools, AI assistants, and games into one static site. Each section has its own address, such as `/privacy/`.
+**Legal, Tools & Sitemap** is the central hub for the Haiere ecosystem. It puts the legal documents and a directory of Haiere tools, AI assistants, and games into one static site. Every section has its own clean address, such as `/privacy/` or `/tools/`, so you can share the exact page you mean.
 
-The site is written in plain HTML, CSS, and JavaScript. It has no framework and no build step.
+The site is plain HTML, CSS, and JavaScript. It has no framework and no runtime dependencies besides Google Fonts. A small Python script generates the route pages.
 
 ---
 
 ## Features
 
-- Seven sections: Privacy, Terms of Use, Sitemap, Cookies, Tools, AI / Bot, and Games
-- Section links that work with the address bar, back and forward buttons, and shared links
+- Seven sections with clean paths: `/privacy/`, `/terms/`, `/sitemap/`, `/cookies/`, `/tools/`, `/ai-bots/`, `/games/`
+- Old hash links such as `/#tools` redirect to the matching clean path
+- Tool, AI, games, and footer lists are data modules in `data/`, not hard-coded markup
+- Lists are rendered in the HTML at build time, so content stays visible if JavaScript fails
+- Footer links to Styleguide and Games
 - Indonesian and English interface, with the choice saved in the browser
 - Dark (default) and light themes, with the choice saved in the browser
 - Keyboard navigation between sections with the arrow keys, Home, and End
@@ -60,8 +63,9 @@ The site is written in plain HTML, CSS, and JavaScript. It has no framework and 
 - Cookie reference table with name, type, purpose, and duration
 - Copy-to-clipboard buttons for summaries and credits
 - Reading progress bar and back-to-top button
+- Breadcrumb on every section page, with a link back to the home page
 - Print styles that print the section you are viewing
-- Reduced-motion support, which turns off animations
+- Light scroll reveal on cards and content, with reduced-motion support
 - Icons drawn as inline SVG, with no icon font
 
 ---
@@ -70,8 +74,8 @@ The site is written in plain HTML, CSS, and JavaScript. It has no framework and 
 
 - HTML5 with semantic landmarks and ARIA attributes
 - CSS3 with custom properties, responsive layout, and print styles
-- Vanilla JavaScript (ES6+)
-- GSAP 3.12.5 with ScrollTrigger, loaded from cdnjs
+- Vanilla JavaScript (ES6+), with no animation library
+- Python 3 (standard library only) for the route build step
 - Google Fonts: Sora, Inter, and JetBrains Mono
 - Inline SVG icon sprite
 - `localStorage` for theme and language
@@ -83,8 +87,8 @@ The site is written in plain HTML, CSS, and JavaScript. It has no framework and 
 ### Prerequisites
 
 - A modern web browser
-- Optional: Python 3, or any static file server, for local preview
-- Internet access to load Google Fonts and GSAP from their CDNs
+- Python 3, to run the build step and for local preview
+- Internet access to load Google Fonts
 
 ### Installation
 
@@ -97,17 +101,23 @@ cd raia-footer
 
 None. The project does not use environment variables or API keys.
 
+### Build
+
+Run the build after you change `index.template.html` or anything in `data/`:
+
+```bash
+python3 build.py
+```
+
+This writes `index.html` and one `index.html` in each section folder (`privacy/`, `terms/`, `sitemap/`, `cookies/`, `tools/`, `ai-bots/`, `games/`). Commit the generated files too, so the site works on static hosting without running the build there.
+
 ### Running Locally
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000 in your browser.
-
-### Build
-
-This project has no build step. Deploy the files as they are.
+Open http://localhost:8000/privacy/ or http://localhost:8000/tools/ in your browser.
 
 ---
 
@@ -126,20 +136,52 @@ This project has no build step. Deploy the files as they are.
 
 ```text
 .
-├── index.html   # Page structure, legal content, tools, AI, and games
-├── style.css    # Themes, layout, responsive rules, animation states, print styles
-├── script.js    # Section routing, theme, mobile menu, copy, progress bar, GSAP reveals
-├── i18n.js      # Indonesian and English translations
+├── index.template.html  # Source for every page: structure, legal text, sprite
+├── build.py             # Generates index.html and the section folders
+├── data/
+│   ├── tools.js         # Beat Tools list
+│   ├── ai-bots.js       # AI & Bots list
+│   ├── games.js         # Games list
+│   └── footer-links.js  # Footer links (Styleguide, Games)
+├── style.css            # Themes, layout, responsive rules, reveal states, print styles
+├── script.js            # Routing, lists, theme, mobile menu, copy, progress, reveal
+├── i18n.js              # Indonesian and English translations
+├── icons.js             # Icon registry
+├── index.html           # Generated: root page (Privacy)
+├── privacy/index.html   # Generated route pages
+├── terms/index.html
+├── sitemap/index.html
+├── cookies/index.html
+├── tools/index.html
+├── ai-bots/index.html
+├── games/index.html
+├── LICENSE
 └── README.md
 ```
+
+Edit `index.template.html`, `data/*.js`, `style.css`, `script.js`, or `i18n.js`. Do not edit the generated `index.html` files by hand, because `build.py` overwrites them.
 
 ---
 
 ## Customization
 
+**Add or change a tool, AI assistant, or game.** Edit the matching file in `data/`. Each item has this shape:
+
+```js
+{
+    name: "HajirSync",
+    status: "Stable",
+    url: "https://hajir.is-a.dev/hajirsync/",
+    icon: "music-note",
+    description: { en: "Sync lyrics with your song.", id: "Sinkronkan lirik dengan lagumu." }
+}
+```
+
+The `icon` value must match a symbol in the sprite, named `i-icon-<icon>`. Add a `repo` field to show a GitHub link on the card. Then run `python3 build.py`.
+
 **Add a language.** Add a new entry to the `DICT` object in `i18n.js`, with the same keys as `en` and `id`. Then add the language code to `SUPPORTED`. The header button switches between two languages, so a third language also needs a change to the toggle logic in `i18n.js`.
 
-**Add a section.** Add a `<section>` with an `id` that matches the route, such as `id="podcast"`. Add the same name to `ROUTES` in `script.js`. Add a tab link with `data-route="podcast"` to the tab bar, and add its text to both language objects in `i18n.js`.
+**Add a section.** Add a `<section>` to `index.template.html` with an `id` and `class="panel"`. Add the route to `ROUTES` in `build.py` and `script.js`. Add a tab link with `data-route` to the tab bar, then run `python3 build.py`.
 
 **Change colors and fonts.** Every color, radius, font, and shadow is a custom property in `style.css`. Dark values live under `:root`, and light values live under `[data-theme="light"]`.
 
@@ -147,9 +189,9 @@ This project has no build step. Deploy the files as they are.
 
 ## Scroll Reveal
 
-Cards, list items, callouts, and tables in the active section fade and rise into view once, using GSAP and ScrollTrigger. Only `opacity` and `transform` are animated.
+Cards, list items, callouts, and tables in the active section fade and rise into view once, using IntersectionObserver. Only `opacity` and `transform` are animated, over 550 ms with `cubic-bezier(0.22, 1, 0.36, 1)`.
 
-When `prefers-reduced-motion: reduce` is set, the GSAP reveal is skipped and transitions are turned off. If GSAP does not load, the page still works. Content is shown without the reveal effect.
+The reveal runs only when JavaScript is on. Without JavaScript, all content is visible. When `prefers-reduced-motion: reduce` is set, no animation runs.
 
 ---
 
@@ -175,7 +217,7 @@ Nothing is sent to a server. The values stay in the visitor's browser.
 | Raia Scrub | Clean the metadata from your files. | https://hajir.is-a.dev/raia-scrub/ |
 | Raia Delta | Compare two texts and spot the differences. | https://hajir.is-a.dev/raia-delta/ |
 | Raia Minify | Shrink the size of HTML, CSS, and JS files. | https://hajir.is-a.dev/raiaminify/ |
-| RaiaSpace | A digital workspace from Raia. | https://hajir.is-a.dev/raiaspace |
+| RaiaSpace | A digital workspace from Raia. Online demo only. | https://hajir.is-a.dev/raiaspace · [Source](https://github.com/haiere/raiaspace) |
 | Calc | A simple calculator for everyday needs. | https://hajir.is-a.dev/calc |
 | QRe | Make QR codes in your browser. Everything is processed locally. | https://hajir.is-a.dev/qre |
 
@@ -192,8 +234,15 @@ Nothing is sent to a server. The values stay in the visitor's browser.
 |---|---|---|
 | Chess | The classic game of chess. | https://hajir.is-a.dev/chess |
 | Loveyou | A small game with a sweet theme. | https://hajir.is-a.dev/loveyou |
-| Orbit Weaver | A game about orbits and motion. | https://hajir.is-a.dev/game/orbit-weaver.html |
-| Starfall | A game about falling stars. | https://hajir.is-a.dev/game/starfall.html |
+| Orbit Weaver | A game about orbits and motion. | https://hajir.is-a.dev/gm/games/orbit-weaver |
+| Starfall | A game about falling stars. | https://hajir.is-a.dev/gm/games/starfall |
+
+## Footer Links
+
+| Name | Link |
+|---|---|
+| Styleguide | https://hajir.is-a.dev/styleguide.html |
+| Games | https://hajir.is-a.dev/gm |
 
 ## Ecosystem
 
@@ -247,13 +296,14 @@ Nothing is sent to a server. The values stay in the visitor's browser.
 ### v4.0.3: November 28, 2026
 
 - Clean path routes for each section (`/privacy/`, `/terms/`, `/tools/`, `/ai-bots/`, `/games/`, and so on). Old `#hash` links redirect automatically.
-- Tool, AI, and game lists are data modules in `data/`. The page is also rendered without JavaScript.
+- Tool, AI, games, and footer lists moved to `data/`. The lists are also rendered at build time, so they show without JavaScript.
 - Scroll reveal uses IntersectionObserver with `opacity` and `transform` only. GSAP is no longer loaded.
-- Added links to Styleguide and Games in the footer.
-- Icons for tools, AI, and games are redrawn from the new SVG set. Other icons are unchanged.
-- Run `python3 build.py` after editing the data or the template.
+- Added footer links to Styleguide and Games.
+- Tool, AI, and game icons redrawn from the new SVG set. Other icons are unchanged.
+- All tool links now use `hajir.is-a.dev`. Signature Music now points to `signature-music.vercel.app`.
+- Breadcrumb on section pages.
 
-### v4.0.3: November 28, 2026
+### v4.0.2: November 13, 2026
 
 - Sections open from hash links such as `/#privacy` and `/#tools`.
 - Icons are drawn as one inline SVG sprite.
