@@ -1569,3 +1569,32 @@ button:disabled,
         align-items: center;
     }
 }
+
+/* v4.1: credit line sits on the left; copy button sits on the right */
+.credit-box { justify-content: flex-start; text-align: left; }
+.credit-box .copy-btn { position: static; margin-left: auto; flex-shrink: 0; }
+
+/* v4.1.1: changelog content stacks (title above list), so the copy button never overlaps text */
+.changelog .copy-text { flex-direction: column; gap: var(--space-2); }
+
+/* v4.1.1: footer links stay in one horizontal row on phones too */
+@media (max-width: 480px) {
+    .footer-links { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 4px 4px; }
+    .footer-link { padding: 0 8px; }
+}
+
+/* v4.1.1: looping tabs. Scroll snap would fight the loop, so it is off while looping */
+.tabs.is-looping { scroll-snap-type: none; }
+
+/* v4.1.2: the tab bar never moves on its own. Scroll snap is off, so the bar stays where the
+   finger leaves it; smooth scrolling is off, so the loop wrap is instant. */
+.tabs,
+.tabs.is-looping {
+    scroll-snap-type: none;
+    scroll-behavior: auto;
+}
+
+.tabs .tab,
+.tabs > li {
+    scroll-snap-align: none;
+}

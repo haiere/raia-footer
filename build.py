@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Raia Footer v4.0.3 · build.py · License: CC0 1.0 Universal
+"""Raia Footer v4.1 · build.py · License: CC0 1.0 Universal
 
 Builds the static pages from index.template.html:
   index.html                 (root, shows the Privacy panel)
@@ -109,7 +109,7 @@ def page_html(route, depth):
         return html
 
     url = SITE + route + '/'
-    title = '%s | Raia Footer v4.0.3' % label
+    title = '%s | Raia Footer v4.1' % label
     html = re.sub(r'<title>.*?</title>', lambda m: '<title>%s</title>' % escape(title), html, count=1, flags=re.S)
     html = set_meta(html, 'name', 'description', description)
     html = set_meta(html, 'name', 'twitter:description', description)
@@ -119,7 +119,7 @@ def page_html(route, depth):
     html = set_meta(html, 'name', 'twitter:title', title)
     html = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + url + m.group(2), html, count=1)
     html = html.replace('"url": "%s"' % SITE, '"url": "%s"' % url)
-    html = html.replace('"name": "Legal Info, Tools & Page List | Raia Footer v4.0.3"',
+    html = html.replace('"name": "Legal Info, Tools & Page List | Raia Footer v4.1"',
                         '"name": "%s"' % escape(title, quote=True), 1)
 
     crumb = ('<nav class="breadcrumb" aria-label="Breadcrumb"><ol>'
